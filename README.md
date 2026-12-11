@@ -12,6 +12,20 @@ A production-grade, highly available, resilient, and observable E-Commerce platf
 
 ## 🗺️ 1. Architecture Overview
 
+### 🎥 Project Walkthrough
+
+<video src="./ahmadabd-system_design-explained.mp4" controls width="100%">
+  <a href="./ahmadabd-system_design-explained.mp4">Watch the project walkthrough video (ahmadabd-system_design-explained.mp4)</a>
+</video>
+
+> **Video Walkthrough:** [ahmadabd-system_design-explained.mp4](./ahmadabd-system_design-explained.mp4) — Explains what this project does and walks through its architecture.
+
+### 🖼️ System Design Diagram
+
+![System Design Diagram](./ahmadabd-system_design-diagram.png)
+
+### 🧩 Service & Infrastructure Topology
+
 ```mermaid
 graph TD
     %% Node Definitions
